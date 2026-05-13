@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "54321",
+    "nombre": "Administrador KIA"
+  },
+  {
+    "id": 2,
+    "username": "vendedor",
+    "password": "kia2025",
+    "nombre": "Vendedor KIA"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "KIA Sportage",
+    "price": 120000000,
+    "category": "SUV",
+    "stock": 8,
+    "description": "SUV moderna con tecnología avanzada y gran rendimiento.",
+    "image": "/kia-sportage.jpg",
+    "offer": true
+  },
+  {
+    "id": 2,
+    "name": "KIA Picanto",
+    "price": 65000000,
+    "category": "Compacto",
+    "stock": 15,
+    "description": "Compacto, económico y perfecto para la ciudad.",
+    "image": "/kia-picanto.avif",
+    "offer": true
+  },
+  {
+    "id": 3,
+    "name": "KIA K5",
+    "price": 130000000,
+    "category": "Sedán",
+    "stock": 5,
+    "description": "Sedán deportivo con diseño elegante y tecnología premium.",
+    "image": "/kia-k5.avif",
+    "offer": false
+  },
+  {
+    "id": 4,
+    "name": "KIA EV6",
+    "price": 180000000,
+    "category": "Eléctrico",
+    "stock": 3,
+    "description": "Vehículo eléctrico futurista con gran autonomía.",
+    "image": "/kia-ev6.avif",
+    "offer": true
+  },
+  {
+    "id": 5,
+    "name": "KIA RIO",
+    "price": 65000000,
+    "category": "Compacto",
+    "stock": 12,
+    "description": "Diseño moderno con excelente rendimiento y eficiencia.",
+    "image": "/kiario5.png",
+    "offer": true
+  },
+  {
+    "id": 6,
+    "name": "KIA Seltos",
+    "price": 95000000,
+    "category": "SUV",
+    "stock": 7,
+    "description": "SUV compacto con estilo y tecnología avanzada.",
+    "image": "/kia-seltos.avif",
+    "offer": false
+  },
+  {
+    "id": 7,
+    "name": "KIA Sorento",
+    "price": 165000000,
+    "category": "SUV",
+    "stock": 4,
+    "description": "SUV grande con capacidad para 7 pasajeros y confort premium.",
+    "image": "/kia-sportage.jpg",
+    "offer": false
+  },
+  {
+    "id": 8,
+    "name": "KIA Stinger",
+    "price": 210000000,
+    "category": "Deportivo",
+    "stock": 2,
+    "description": "Gran turismo deportivo con motor turbo de alto rendimiento.",
+    "image": "/kia-k5.avif",
+    "offer": false
+  },
+  {
+    "id": 9,
+    "name": "KIA Carnival",
+    "price": 145000000,
+    "category": "Minivan",
+    "stock": 6,
+    "description": "Minivan familiar con espacio, lujo y tecnología de vanguardia.",
+    "image": "/kia-seltos.avif",
+    "offer": true
+  },
+  {
+    "id": 10,
+    "name": "KIA EV9",
+    "price": 230000000,
+    "category": "Eléctrico",
+    "stock": 2,
+    "description": "SUV eléctrico de gran tamaño con autonomía superior a 500 km.",
+    "image": "/kia-ev6.avif",
+    "offer": false
+  },
+  {
+    "id": 11,
+    "name": "KIA Niro",
+    "price": 110000000,
+    "category": "Híbrido",
+    "stock": 9,
+    "description": "Vehículo híbrido compacto con bajo consumo y alta eficiencia.",
+    "image": "/kia-picanto.avif",
+    "offer": true
+  }
+]
