@@ -57,6 +57,7 @@ const menuItems = [
   { route: '/dashboard',          icon: 'bi-house-fill',       label: 'Inicio' },
   { route: '/dashboard/productos', icon: 'bi-car-front-fill',   label: 'Productos' },
   { route: '/dashboard/ofertas',  icon: 'bi-tag-fill',          label: 'Ofertas' },
+  { route: '/dashboard/usuarios', icon: 'bi-people-fill',       label: 'Usuarios' },
   { route: '/dashboard/contacto', icon: 'bi-envelope-fill',     label: 'Contacto' }
 ]
 </script>

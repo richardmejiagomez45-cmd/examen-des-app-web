@@ -1,7 +1,6 @@
 <!--
   LoginView.vue
-  Vista de inicio de sesión.
-  Valida credenciales contra usuarios.json (solo educativo, no para producción).
+  Inicio de sesión validando credenciales contra MockAPI.
 -->
 <template>
   <div class="login-page d-flex justify-content-center align-items-center min-vh-100">
@@ -17,7 +16,7 @@
         <p class="text-muted small">Panel de administración</p>
       </div>
 
-      <!-- Alerta de error con Bootstrap -->
+      <!-- Alerta de error -->
       <div v-if="errorMsg" class="alert alert-danger d-flex align-items-center gap-2" role="alert">
         <i class="bi bi-exclamation-triangle-fill"></i>
         <span>{{ errorMsg }}</span>
@@ -71,21 +70,12 @@
         >
           <span v-if="loading" class="spinner-border spinner-border-sm me-2"></span>
           <i v-else class="bi bi-box-arrow-in-right me-2"></i>
-          Ingresar
+          {{ loading ? 'Verificando...' : 'Ingresar' }}
         </button>
       </form>
 
-      <!-- Credenciales de demo -->
-      <div class="mt-4 p-3 bg-light rounded border">
-        <p class="small text-muted mb-1 fw-semibold">
-          <i class="bi bi-info-circle me-1"></i>Credenciales de demo:
-        </p>
-        <code class="small d-block">Usuario: admin | Contraseña: 54321</code>
-
-      </div>
-
-      <!-- Aviso educativo -->
-      <p class="text-center text-muted mt-3" style="font-size: 0.72rem;">
+      <!-- Aviso -->
+      <p class="text-center text-muted mt-4" style="font-size: 0.72rem;">
         ⚠️ Autenticación simulada — solo con fines educativos
       </p>
     </div>
@@ -95,7 +85,7 @@
 <script setup>
 import { ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { login } from '@/services/authService'
+import { login } from '@/services/authService'  // ahora es async
 
 const router = useRouter()
 
@@ -113,10 +103,8 @@ async function handleLogin() {
 
   loading.value = true
 
-  // Simular pequeña demora de red
-  await new Promise(r => setTimeout(r, 600))
-
-  const result = login(form.value.username, form.value.password)
+  // login ahora es async y consulta MockAPI
+  const result = await login(form.value.username, form.value.password)
 
   if (result.success) {
     router.push('/dashboard')
